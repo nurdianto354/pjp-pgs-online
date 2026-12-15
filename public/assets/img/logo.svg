@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Latar Belakang Kotak Hijau Tua -->
+  <rect width="512" height="512" rx="120" fill="#2d5542" />
+
+  <!-- Garis Pinggir Halus (Border Dalam) -->
+  <rect x="24" y="24" width="464" height="464" rx="100" fill="none" stroke="#688c77" stroke-width="8" opacity="0.85" />
+
+  <!-- Menara Kiri -->
+  <!-- Kubah Menara -->
+  <path d="M 160 162 C 160 140 185 140 185 162 Z" fill="#ffffff" />
+  <!-- Tiang Menara -->
+  <path d="M 160 174 H 210 V 334 H 160 Z" fill="#ffffff" />
+
+  <!-- Badan & Kubah Utama Masjid -->
+  <g fill="#ffffff">
+    <!-- Kubah Utama (Onion Dome) -->
+    <path d="M 292 144 
+             C 300 164 346 195 372 208
+             C 388 216 388 238 376 250
+             C 356 268 228 268 208 250
+             C 196 238 196 216 212 208
+             C 238 195 284 164 292 144 Z" />
+
+    <!-- Bangunan Bawah Masjid -->
+    <path d="M 218 262 H 366 V 334 H 312 V 296 C 312 278 272 278 272 296 V 334 H 218 Z" />
+  </g>
+</svg>

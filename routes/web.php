@@ -109,9 +109,13 @@ Route::group(['middleware' => 'auth'], function() {
 
     Route::controller(MuridController::class)->prefix('murid')->group(function () {
         Route::get('index', 'index')->name('murid.index');
+        Route::get('get-kelas', 'getKelas')->name('murid.get_kelas');
         Route::post('create', 'create')->name('murid.create');
+        Route::post('toggle-status/{id}', 'toggleStatus')->name('murid.toggle_status');
         Route::post('delete/{id}', 'destroy')->name('murid.destroy');
         Route::get('export-excel', 'exportExcel')->name('murid.export_excel');
+        Route::get('kenaikan-kelas/murid', 'getMuridForKenaikanKelas')->name('murid.kenaikan_kelas.get_murid');
+        Route::post('kenaikan-kelas', 'prosesKenaikanKelas')->name('murid.kenaikan_kelas.process');
     });
 
     Route::controller(KurikulumTargetController::class)->prefix('kurikulum-target')->group(function () {
